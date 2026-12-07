@@ -44,12 +44,6 @@ To Do List/
 └── README.md    # Project documentation
 ```
 
-## Screenshots
-
-- *Light Mode Desktop View* — Add screenshot here
-- *Dark Mode Desktop View* — Add screenshot here
-- *Mobile View* — Add screenshot here
-
 ## Live Demo
 
 - [My Tasks — Live on Vercel](https://to-do-list-one-tau-88.vercel.app/)
